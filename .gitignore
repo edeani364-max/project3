@@ -1,3 +1,9 @@
 venv/
 venv/
 venv/
+
+app/__pycache__/
+app/test.db
+get-pip.py
+test.db
+.si.json
